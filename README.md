@@ -18,7 +18,7 @@
 
 ---
 
-## 👋 A bit about me
+## A bit about me
 
 I'm a backend engineer from Karachi, and I've been doing this for about 8 years now, mostly in Go and Java. These days I'm a Senior Software Engineer at **[Careem](https://www.careem.com)**, where I work on the inventory systems behind our grocery business. Before that I spent a couple of years on ride-hailing at Careem, and before *that* I was at **Paysys Labs** building banking software.
 
@@ -28,7 +28,7 @@ Lately I've also been bringing LLMs, RAG and agent workflows into real product f
 
 I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at NED University.
 
-## 🧩 Some things I've worked on
+## Some things I've worked on
 
 **Grocery inventory at Careem**
 - I led a team of four to replace manual stock allocation across 10 distribution centers, 100+ stores and around 35K SKUs. What used to take up to 12 hours now happens instantly, and the system places 2,800+ restock orders a day. People used to place about 53 by hand.
@@ -45,7 +45,7 @@ I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at N
 - Built core banking and card features for a branchless banking platform with 250K+ accounts and 1.2M+ transactions a month, running at 99.95% uptime.
 - Worked on an ISO 8583 payment switch that routes bill payments in under 120ms.
 
-## 🛠️ What I work with
+## What I work with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,java,spring,python,postgres,mysql,redis,dynamodb,kafka,aws,docker,kubernetes,prometheus,grafana,git,linux&perline=8" alt="Go, Java, Spring, Python, PostgreSQL, MySQL, Redis, DynamoDB, Kafka, AWS, Docker, Kubernetes, Prometheus, Grafana, Git, Linux" />
@@ -61,7 +61,7 @@ I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at N
 
 On the design side, I spend most of my time with domain-driven design, event-driven microservices and patterns like the transactional outbox, and I still know my way around ISO 8583 from my banking days.
 
-## 📊 On GitHub
+## On GitHub
 
 Most of my day-to-day code lives in private repos at work, so what you see here is mainly side projects and experiments.
 
@@ -79,7 +79,7 @@ Most of my day-to-day code lives in private repos at work, so what you see here 
   </picture>
 </p>
 
-## 🌐 Off the clock
+## Off the clock
 
 Outside work I also run **Code Eat Explore** on YouTube and Instagram. Come say hi:
 
