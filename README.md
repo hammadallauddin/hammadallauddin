@@ -24,7 +24,7 @@ I'm a backend engineer from Karachi, and I've been doing this for about 8 years 
 
 I like owning things end to end: writing the design doc, building it, shipping it, and then being the one who gets paged when it breaks (which, ideally, is never).
 
-Lately I've also been bringing LLMs, RAG and agent workflows into real product features, and I'm going deeper on LangGraph and multi-agent setups. If you're working on something open source in that space, or anything in distributed systems, I'd love to hear about it.
+Lately I've also been bringing LLMs, RAG and agent workflows into real product features, and I'm going deeper on LangGraph and multi-agent setups. If you're working on something open source in that space, or anything in distributed systems, I'd love to hear about it. The easiest way to reach me is on [LinkedIn](https://linkedin.com/in/hammadallauddin).
 
 I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at NED University.
 
@@ -48,11 +48,10 @@ I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at N
 ## 🛠️ What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,java,spring,python,postgres,mysql,redis,kafka,aws,docker,kubernetes,prometheus,grafana,git,linux&perline=8" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=go,java,spring,python,postgres,mysql,redis,dynamodb,kafka,aws,docker,kubernetes,prometheus,grafana,git,linux&perline=8" alt="Go, Java, Spring, Python, PostgreSQL, MySQL, Redis, DynamoDB, Kafka, AWS, Docker, Kubernetes, Prometheus, Grafana, Git, Linux" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
   <img src="https://img.shields.io/badge/Amazon%20SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white" alt="SQS" />
   <img src="https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white" alt="Dynatrace" />
   <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" />
@@ -62,19 +61,13 @@ I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at N
 
 On the design side, I spend most of my time with domain-driven design, event-driven microservices and patterns like the transactional outbox, and I still know my way around ISO 8583 from my banking days.
 
-## 📊 My GitHub, in numbers
+## 📊 On GitHub
+
+Most of my day-to-day code lives in private repos at work, so what you see here is mainly side projects and experiments.
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hammadallauddin&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hammadallauddin&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hammadallauddin&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hammadallauddin&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hammadallauddin&theme=tokyonight" alt="Contribution summary" />
 </p>
 
 <!-- The snake is generated daily by .github/workflows/snake.yml into the "output" branch -->
