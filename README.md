@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Backend+engineer+%E2%80%94+Go+%26+Java;Event-driven+systems+at+14.8M+events%2Fday;Inventory+%26+supply-chain+platforms+%40+Careem;Building+LLM-powered+%26+agentic+features" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hammad.;I+build+backend+systems+in+Go+and+Java.;Mostly+inventory+and+logistics+at+Careem.;Lately%2C+LLMs%2C+RAG+and+agents+too." alt="Typing SVG" /></a>
 
 <p>
   <a href="https://hammadallauddin.github.io"><img src="https://img.shields.io/badge/Portfolio-hammadallauddin.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -18,28 +18,34 @@
 
 ---
 
-## 👨‍💻 About me
+## 👋 A bit about me
 
-I'm a **Senior Software Engineer** with **8 years** of backend experience in **Go** and **Java** — at **[Careem](https://www.careem.com)** (grocery delivery, ride-hailing) and **Paysys Labs** (banking & payments). I own systems end to end, from design RFC to production launch and on-call.
+I'm a backend engineer from Karachi, and I've been doing this for about 8 years now, mostly in Go and Java. These days I'm a Senior Software Engineer at **[Careem](https://www.careem.com)**, where I work on the inventory systems behind our grocery business. Before that I spent a couple of years on ride-hailing at Careem, and before *that* I was at **Paysys Labs** building banking software.
 
-- 🔭 **Currently** — leading inventory & supply-chain platform work at Careem, and bringing LLMs, RAG and agentic workflows into production features.
-- 🌱 **Learning** — advanced LLM orchestration, agent-based architectures (LangGraph) and multi-actor workflows.
-- 🤝 **Open to** — collaborating on open-source AI, autonomous agents and distributed-systems projects.
-- 🎓 **Education** — MS Data Science (2021) & BE Software Engineering (2018), NED University of Engineering & Technology.
-- 📍 Karachi, Pakistan
+I like owning things end to end: writing the design doc, building it, shipping it, and then being the one who gets paged when it breaks (which, ideally, is never).
 
-## 🚀 Highlights
+Lately I've also been bringing LLMs, RAG and agent workflows into real product features, and I'm going deeper on LangGraph and multi-agent setups. If you're working on something open source in that space, or anything in distributed systems, I'd love to hear about it.
 
-| | Impact |
-|---|---|
-| 📦 **Automated stock allocation** | Led a team of 4 replacing manual allocation across 10 DCs, 100+ stores and ~35K SKUs — from up to **12 hours → instant**, **2,800+ restock orders/day** (up from ~53 by hand). |
-| 🔁 **ERP ↔ warehouse sync in Go** | Transactional outbox + partitioned workers with leader election and a request state machine — **84% fewer mismatches**, **22% less spoilage**. |
-| 📉 **Shelf-aware restocking** | Stores only get what they can hold — **91% fewer rejected deliveries**. |
-| 🛡️ **Platform reliability** | On-call owner for a platform doing **14.8M events/day at 53ms p95**; cut alerts from 20–30/week to almost none (DLQs, retries, replay tools, SLO alerting). |
-| 🚗 **Ride-hailing** | Preference-aware dispatch (**+26% driver availability**), automated reactivation (**64% resolved instantly**), self-service flows saving **~1,800 support hours/month**. |
-| 🏦 **Banking** | Core banking & card features for a branchless platform serving **250K+ accounts** and **1.2M+ txns/month** at **99.95% uptime**; ISO 8583 switch routing in **< 120ms**. |
+I did my BE in Software Engineering (2018) and an MS in Data Science (2021) at NED University.
 
-## 🛠️ Tech stack
+## 🧩 Some things I've worked on
+
+**Grocery inventory at Careem**
+- I led a team of four to replace manual stock allocation across 10 distribution centers, 100+ stores and around 35K SKUs. What used to take up to 12 hours now happens instantly, and the system places 2,800+ restock orders a day. People used to place about 53 by hand.
+- We made restocking aware of shelf space, so stores stop receiving stock they can't fit. Rejected deliveries dropped by 91%.
+- I rebuilt the stock sync between our ERP and the warehouse systems in Go, using a transactional outbox, partitioned workers and a small state machine per request so retries can't double-post or lose stock. Mismatches fell by 84% and spoilage by 22%.
+- I look after reliability for the platform, which handles 14.8M events a day at 53ms p95. We went from 20–30 alerts a week to almost none with dead-letter queues, smarter retries, replay tools and SLO-based alerting.
+
+**Ride-hailing at Careem**
+- Taught dispatch to respect driver preferences, which raised driver availability by 26%.
+- Automated driver reactivation, so 64% of cases now resolve on the spot instead of waiting around 5 days for support.
+- Built self-service flows for onboarding and profile changes that save support roughly 1,800 hours a month.
+
+**Banking at Paysys Labs**
+- Built core banking and card features for a branchless banking platform with 250K+ accounts and 1.2M+ transactions a month, running at 99.95% uptime.
+- Worked on an ISO 8583 payment switch that routes bill payments in under 120ms.
+
+## 🛠️ What I work with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,java,spring,python,postgres,mysql,redis,kafka,aws,docker,kubernetes,prometheus,grafana,git,linux&perline=8" alt="Tech stack" />
@@ -54,9 +60,9 @@ I'm a **Senior Software Engineer** with **8 years** of backend experience in **G
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
 </p>
 
-**Design:** Domain-Driven Design · Event-Driven Microservices · Outbox Pattern · Idempotency & State Machines · ISO 8583
+On the design side, I spend most of my time with domain-driven design, event-driven microservices and patterns like the transactional outbox, and I still know my way around ISO 8583 from my banking days.
 
-## 📊 GitHub insights
+## 📊 My GitHub, in numbers
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=hammadallauddin&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
@@ -80,7 +86,9 @@ I'm a **Senior Software Engineer** with **8 years** of backend experience in **G
   </picture>
 </p>
 
-## 🌐 Elsewhere
+## 🌐 Off the clock
+
+Outside work I also run **Code Eat Explore** on YouTube and Instagram. Come say hi:
 
 <p>
   <a href="https://www.youtube.com/@code_eat_explore"><img src="https://img.shields.io/badge/YouTube-Code%20Eat%20Explore-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
